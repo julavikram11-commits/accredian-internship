@@ -1,0 +1,32 @@
+[
+  {
+    "id": "lead_1776781808675_mtdev19",
+    "name": "John Smith",
+    "email": "john@company.com",
+    "company": "Acme Corp",
+    "phone": "+91 98765 43210",
+    "employees": "201–500 employees",
+    "message": "Looking to upskill our data team",
+    "submittedAt": "2026-04-21T14:30:08.675Z"
+  },
+  {
+    "id": "lead_1776782255759_sj88zvd",
+    "name": "John Smith",
+    "email": "john@company.com",
+    "company": "Acme Corp",
+    "phone": "+91 98765 43210",
+    "employees": "501–1000 employees",
+    "message": "gujhvujjjhjhm",
+    "submittedAt": "2026-04-21T14:37:35.759Z"
+  },
+  {
+    "id": "lead_1776786161989_xl94wla",
+    "name": "John Smith",
+    "email": "john@company.com",
+    "company": "Acme Corp",
+    "phone": "+91 98765 43210",
+    "employees": "10–50 employees",
+    "message": "zcsdsv",
+    "submittedAt": "2026-04-21T15:42:41.989Z"
+  }
+]
